@@ -1,10 +1,13 @@
 <?php
 
 $index = $_GET["index"];
-$name = $_GET["name"];
+
+$Username = $_POST["Username"];
+$Password = $_POST["password"];
+echo $username;
+echo $password;
 
 
-echo $value;
 
 
 
@@ -52,11 +55,11 @@ echo $value;
 
 </body>
 <p>
-  <form method="post">
-  <input type="">
-  <input type="password">
+  <form method="POST">
+  <input type="text" name= "username">
+  <input type="password" name="password">
    <button type="submit">logga in</button>
-   
+
 </form>
 </body>
 <html>
