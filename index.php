@@ -1,7 +1,7 @@
 <?php
 
 
-$name= Hermano; 
+$name = "Hermano"; 
 
 echo $value;
 
