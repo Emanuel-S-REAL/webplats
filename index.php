@@ -1,4 +1,8 @@
-    
+<?php
+
+phpinfo();
+
+?>
 
 <html lang="sv">
 <head>
