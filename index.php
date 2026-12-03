@@ -2,6 +2,8 @@
 
 phpinfo();
 
+echo "Hej!";
+
 ?>
 
 <html lang="sv">
