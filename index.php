@@ -56,8 +56,8 @@ echo $password;
 </body>
 <p>
   <form method="POST">
-  <input type="text" name= "username">
-  <input type="password" name="password">
+  <input type="text" name= "username" placeholder="username">
+  <input type="password" name="password" placeholder="password">
    <button type="submit">logga in</button>
 
 </form>
