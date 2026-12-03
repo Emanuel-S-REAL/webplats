@@ -52,8 +52,12 @@ echo $value;
 
 </body>
 <p>
-   <?php echo "hej $name Du har valt index nr $index"; ?>
-</p>
+  <form method="post">
+  <input type="">
+  <input type="password">
+   <button type="submit">logga in</button>
+   
+</form>
 </body>
 <html>
 
