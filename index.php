@@ -1,7 +1,7 @@
 <?php
 
 
-$value= 1; 
+$name= Hermano; 
 
 echo $value;
 
@@ -48,4 +48,10 @@ echo $value;
     <script src="script.js"></script> 
 
 </body>
+<p>
+   <?php echo "hej $name"; ?>
+</p>
+</body>
+<html>
+
 
