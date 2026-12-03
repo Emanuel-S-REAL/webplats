@@ -52,7 +52,7 @@ echo $value;
 
 </body>
 <p>
-   <?php echo "Du har valt index nr $name"; ?>
+   <?php echo "Du har valt index nr $name index"; ?>
 </p>
 </body>
 <html>
