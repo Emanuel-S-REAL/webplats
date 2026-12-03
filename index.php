@@ -2,8 +2,8 @@
 
 $index = $_GET["index"];
 
-$Username = $_POST["Username"];
-$Password = $_POST["password"];
+$username = $_POST["username"];
+$password = $_POST["password"];
 echo $username;
 echo $password;
 
