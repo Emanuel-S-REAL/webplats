@@ -1,7 +1,7 @@
 <?php
 
 $index = $_GET["index"];
-$_GET["name"];
+$name = $_GET["name"];
 
 
 echo $value;
