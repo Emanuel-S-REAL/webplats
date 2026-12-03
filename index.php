@@ -1,5 +1,5 @@
+    
 
-<!DOCTYPE html>
 <html lang="sv">
 <head>
     <meta charset="UTF-8">
@@ -36,7 +36,7 @@
         Återställ
     </button>
 
-    <script src="script.js"></script>
+    <script src="script.js"></script> 
 
 </body>
 
