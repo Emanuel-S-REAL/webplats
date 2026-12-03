@@ -1,7 +1,7 @@
 <?php
 
 $index = $_GET["index"];
-
+$_GET["name"];
 
 
 echo $value;
@@ -52,7 +52,7 @@ echo $value;
 
 </body>
 <p>
-   <?php echo "Du har valt index nr $index"; ?>
+   <?php echo "hej $name "Du har valt index nr $index"; ?>
 </p>
 </body>
 <html>
