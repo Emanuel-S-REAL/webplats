@@ -1,5 +1,5 @@
 <?php
-
+session_start();
 $inmatat_lösenord = $_GET["password"];
 $rätt_lösenord = "ABC123_";
 
