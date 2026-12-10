@@ -1,11 +1,13 @@
 <?php
 
-$index = $_GET["index"];
+$inmatat_lösenord = $_GET["password"];
+$rätt_lösenord = "ABC123_";
 
-$username = $_POST["username"];
-$password = $_POST["password"];
-echo $username;
-echo $password;
+if($inmatat_lösenord == $rätt_lösenord){
+echo "Du har loggat in.";
+}else {
+    echo "fel lösenord.";
+}
 
 
 
